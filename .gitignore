@@ -1,28 +1,21 @@
 # Dependencies
 node_modules/
-vendor/
 
 # Build outputs
+dist/
+build/
 .next/
 out/
-dist/
-backend/server
-backend/blog-studio
-
-# Runtime data
-data/*.db
-data/*.db-shm
-data/*.db-wal
-uploads/
+*.tsbuildinfo
 
 # Env
 .env
+.env.local
 *.env.local
 
-# Go
-*.exe
-*.test
-*.out
+# Logs / coverage
+*.log
+coverage/
 
 # OS
 .DS_Store

@@ -1,0 +1,26 @@
+{
+  "name": "boomcats",
+  "version": "0.1.0",
+  "private": true,
+  "description": "炸弹喵 — 可配置卡牌与规则的 Web 多人抽卡桌游（参考《炸弹猫》玩法）",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @boomcats/shared",
+    "dev:server": "npm run dev -w @boomcats/server",
+    "dev:client": "npm run dev -w @boomcats/client",
+    "dev": "npm run build:shared && concurrently -n server,client -c blue,green \"npm:dev:server\" \"npm:dev:client\"",
+    "build": "npm run build:shared && npm run build -w @boomcats/server && npm run build -w @boomcats/client",
+    "test": "npm run test -w @boomcats/shared"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
