@@ -1,0 +1,25 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c89b6a"/><stop offset="1" stop-color="#8a5a32"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- ears -->
+  <path d="M36 40 L31 26 L45 35 Z" fill="#fff7ec"/>
+  <path d="M64 40 L69 26 L55 35 Z" fill="#fff7ec"/>
+  <!-- head -->
+  <circle cx="50" cy="46" r="18" fill="#fff7ec"/>
+  <circle cx="43" cy="44" r="2.8" fill="#2a2342"/>
+  <circle cx="57" cy="44" r="2.8" fill="#2a2342"/>
+  <path d="M47 50 L53 50 L50 53 Z" fill="#ff9a8b"/>
+  <!-- big beard -->
+  <path d="M34 52 Q50 60 66 52 Q66 82 50 86 Q34 82 34 52 Z" fill="#5a3a22"/>
+  <path d="M40 54 Q50 60 60 54 Q60 74 50 80 Q40 74 40 54 Z" fill="#7a5232"/>
+  <!-- moustache -->
+  <path d="M40 51 Q45 47 50 51 Q55 47 60 51 Q55 55 50 53 Q45 55 40 51 Z" fill="#4a2f1c"/>
+</svg>

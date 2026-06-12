@@ -1,0 +1,28 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a6bff"/><stop offset="1" stop-color="#3a2c9c"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#fff7ec"/><stop offset="1" stop-color="#bcd0ff"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- stand -->
+  <path d="M34 78 H66 L60 70 H40 Z" fill="#2a2342"/>
+  <!-- orb -->
+  <circle cx="50" cy="48" r="24" fill="url(#orb)"/>
+  <circle cx="50" cy="48" r="24" fill="none" stroke="#2a2342" stroke-width="3"/>
+  <!-- eye inside -->
+  <path d="M38 48 Q50 38 62 48 Q50 58 38 48 Z" fill="#fff7ec" stroke="#3a2c9c" stroke-width="2"/>
+  <circle cx="50" cy="48" r="5.5" fill="#3a2c9c"/>
+  <circle cx="48" cy="46" r="1.8" fill="#fff7ec"/>
+  <!-- sparkles -->
+  <path d="M74 28 l1.5 4 4 .6 -3 2.6 .8 4 -3.3-2.2 -3.3 2.2 .8-4 -3-2.6 4-.6z" fill="#ffe27a"/>
+  <circle cx="30" cy="30" r="2.4" fill="#fff7ec"/>
+  <circle cx="72" cy="60" r="2" fill="#fff7ec" opacity="0.8"/>
+</svg>

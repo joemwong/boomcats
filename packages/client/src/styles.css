@@ -148,6 +148,12 @@ body {
   font-size: 13px;
   margin-top: 18px;
 }
+.field-hint {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  margin: 8px 0 0;
+}
 
 .room-share {
   text-align: center;
@@ -306,6 +312,24 @@ body {
 .card-emoji {
   font-size: 26px;
   margin-top: 4px;
+}
+.card-art {
+  width: 100%;
+  max-width: 70px;
+  aspect-ratio: 1 / 1;
+  margin-top: 2px;
+  display: block;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
+}
+.game-card.small .card-art {
+  max-width: 50px;
+}
+.game-card.back {
+  padding: 6px;
+}
+.card-art.back-art {
+  max-width: 100%;
+  margin-top: 0;
 }
 .card-name {
   font-size: 13px;

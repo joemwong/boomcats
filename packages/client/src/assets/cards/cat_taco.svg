@@ -1,0 +1,25 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24d"/><stop offset="1" stop-color="#e8961a"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- taco shell -->
+  <path d="M22 70 Q50 28 78 70 Z" fill="#f6c042" stroke="#2a2342" stroke-width="3" stroke-linejoin="round"/>
+  <!-- filling -->
+  <path d="M26 68 Q50 40 74 68 Z" fill="#7bdc8a"/>
+  <path d="M30 68 H70 L66 60 Q50 56 34 60 Z" fill="#e0533d"/>
+  <!-- cat ears + face peeking -->
+  <path d="M38 44 L34 32 L46 40 Z" fill="#3a2a4a"/>
+  <path d="M62 44 L66 32 L54 40 Z" fill="#3a2a4a"/>
+  <circle cx="50" cy="50" r="14" fill="#fff7ec"/>
+  <circle cx="45" cy="49" r="2.4" fill="#2a2342"/>
+  <circle cx="55" cy="49" r="2.4" fill="#2a2342"/>
+  <path d="M48 54 L52 54 L50 57 Z" fill="#ff9a8b"/>
+  <g stroke="#2a2342" stroke-width="1.3" stroke-linecap="round"><path d="M36 52 L44 53"/><path d="M64 52 L56 53"/></g>
+</svg>

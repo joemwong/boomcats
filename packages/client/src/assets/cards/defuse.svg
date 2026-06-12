@@ -1,0 +1,25 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39d6a3"/><stop offset="1" stop-color="#138a6a"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- fuse wire being cut -->
+  <path d="M16 64 Q34 50 46 58" fill="none" stroke="#2a2342" stroke-width="4" stroke-linecap="round"/>
+  <path d="M84 36 Q66 50 54 44" fill="none" stroke="#2a2342" stroke-width="4" stroke-linecap="round" opacity="0.45" stroke-dasharray="2 5"/>
+  <!-- scissors -->
+  <g stroke="#fff7ec" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M40 74 L66 40"/>
+    <path d="M40 38 L66 72"/>
+  </g>
+  <circle cx="37" cy="76" r="6.5" fill="none" stroke="#fff7ec" stroke-width="4"/>
+  <circle cx="37" cy="36" r="6.5" fill="none" stroke="#fff7ec" stroke-width="4"/>
+  <circle cx="53" cy="56" r="3" fill="#fff7ec"/>
+  <!-- spark of safety -->
+  <path d="M74 22 l1.8 4.4 4.4 .6 -3.4 3 1 4.6 -3.8-2.5 -3.8 2.5 1-4.6 -3.4-3 4.4-.6z" fill="#eaffd6"/>
+</svg>
