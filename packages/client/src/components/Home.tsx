@@ -11,6 +11,15 @@ export function Home({ onCreate, onJoin }: Props) {
 
   const trimmed = name.trim();
 
+  // 「加入房间」按钮的禁用原因，用于给出明确提示
+  const joinHint = !trimmed
+    ? code.length < 4
+      ? '请填写昵称和 4 位房间码'
+      : '请先填写昵称'
+    : code.length < 4
+      ? '请输入 4 位房间码'
+      : '';
+
   return (
     <div className="home">
       <h1 className="title">🐱💣 炸弹喵</h1>
@@ -50,6 +59,7 @@ export function Home({ onCreate, onJoin }: Props) {
         >
           加入房间
         </button>
+        {joinHint && <p className="field-hint">{joinHint}</p>}
       </div>
 
       <p className="hint">提示：把房间码发给朋友，2–5 人即可开局。</p>
