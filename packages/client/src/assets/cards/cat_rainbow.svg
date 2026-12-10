@@ -1,0 +1,27 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ad7ff"/><stop offset="1" stop-color="#c98bff"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- rainbow arc -->
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M20 60 A30 30 0 0 1 80 60" stroke="#ff6b6b"/>
+    <path d="M26 60 A24 24 0 0 1 74 60" stroke="#ffd24d"/>
+    <path d="M32 60 A18 18 0 0 1 68 60" stroke="#5fd07a"/>
+    <path d="M38 60 A12 12 0 0 1 62 60" stroke="#5aa9ff"/>
+  </g>
+  <!-- cat head -->
+  <path d="M38 66 L33 52 L46 60 Z" fill="#fff7ec"/>
+  <path d="M62 66 L67 52 L54 60 Z" fill="#fff7ec"/>
+  <circle cx="50" cy="72" r="15" fill="#fff7ec"/>
+  <circle cx="44" cy="71" r="2.6" fill="#2a2342"/>
+  <circle cx="56" cy="71" r="2.6" fill="#2a2342"/>
+  <path d="M47 76 L53 76 L50 80 Z" fill="#ff9a8b"/>
+  <g stroke="#c98bff" stroke-width="1.4" stroke-linecap="round"><path d="M34 73 L43 74"/><path d="M66 73 L57 74"/></g>
+</svg>

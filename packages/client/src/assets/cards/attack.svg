@@ -1,0 +1,27 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5e8a"/><stop offset="1" stop-color="#a11243"/>
+    </linearGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="url(#hl)"/>
+  <!-- sword 1 (top-left to bottom-right) -->
+  <g transform="rotate(45 50 50)">
+    <rect x="47" y="16" width="6" height="44" rx="2" fill="#fff7ec"/>
+    <path d="M50 12 L47 18 L53 18 Z" fill="#fff7ec"/>
+    <rect x="40" y="60" width="20" height="5" rx="2.5" fill="#2a2342"/>
+    <rect x="47.5" y="64" width="5" height="12" rx="2" fill="#2a2342"/>
+  </g>
+  <!-- sword 2 (top-right to bottom-left) -->
+  <g transform="rotate(-45 50 50)">
+    <rect x="47" y="16" width="6" height="44" rx="2" fill="#ffe27a"/>
+    <path d="M50 12 L47 18 L53 18 Z" fill="#ffe27a"/>
+    <rect x="40" y="60" width="20" height="5" rx="2.5" fill="#2a2342"/>
+    <rect x="47.5" y="64" width="5" height="12" rx="2" fill="#2a2342"/>
+  </g>
+  <circle cx="50" cy="50" r="3.5" fill="#2a2342"/>
+</svg>
